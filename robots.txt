@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bowyertransformer.github.io/deadlock-mod-error-fixer-stutter-fix/sitemap.xml
